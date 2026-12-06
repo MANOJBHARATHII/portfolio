@@ -1,0 +1,86 @@
+import { ProjectItem } from '../types';
+
+export const projectsData: ProjectItem[] = [
+  {
+    id: 'it-support-agentic-rag',
+    number: '01',
+    title: 'IT SUPPORT AGENTIC RAG',
+    subtitle: 'Agentic Workflow & Semantic Retrieval System',
+    category: 'AI ENGINEERING / RAG SYSTEMS',
+    description:
+      'An intelligent IT support assistant built using LangGraph and FastAPI. It routes employee queries through knowledge-base retrieval and tool-based actions to generate grounded responses.',
+    technologies: ['Python', 'FastAPI', 'LangGraph', 'Pinecone', 'RAG'],
+    features: [
+      'Agentic workflow routing across retrieval and tool paths',
+      'Semantic search over IT documentation',
+      'Private knowledge-base retrieval with Pinecone',
+      'Grounded AI responses minimizing hallucination',
+      'Live deployment on Render with FastAPI backend',
+    ],
+    accent: 'pink',
+    liveDemoUrl: 'https://it-support-agentic-rag-12o2.onrender.com/',
+    githubUrl: 'https://github.com/MANOJBHARATHII',
+    architectureSummary: '2-Path LangGraph Router → Pinecone Vector Search + Tool Execution → Grounded FastAPI Response',
+    architectureNodes: [
+      { label: 'Employee Query', sublabel: 'REST API Input', tone: 'white' },
+      { label: 'LangGraph Router', sublabel: '2-Path Decision', tone: 'purple' },
+      { label: 'Pinecone KB', sublabel: 'Semantic Search', tone: 'lime' },
+      { label: 'Tool Actions', sublabel: 'Grounded Output', tone: 'pink' },
+    ],
+  },
+  {
+    id: 'care-companion',
+    number: '02',
+    title: 'CARE COMPANION',
+    subtitle: 'Agentic RAG Health Assistant',
+    category: 'MULTIMODAL AI / API SECURITY',
+    description:
+      'A multimodal AI assistant designed to provide intelligent responses using medical knowledge retrieval, external web search, and image analysis.',
+    technologies: ['LangGraph', 'FastAPI', 'Pinecone', 'Tavily', 'Groq Vision'],
+    features: [
+      'Three-path intelligent routing via LangGraph',
+      'Medical knowledge-base retrieval in Pinecone',
+      'External web search fallback using Tavily',
+      'Medical image analysis powered by Groq Vision',
+      'HMAC signature authentication',
+      'Bearer token authentication & IP allowlisting',
+    ],
+    accent: 'lime',
+    liveDemoUrl: 'https://medical-agentic-chatbot-oyvd.onrender.com/',
+    githubUrl: 'https://github.com/MANOJBHARATHII',
+    architectureSummary: 'HMAC + Bearer + IP Gate → 3-Path LangGraph → Pinecone KB / Tavily Web / Groq Vision',
+    architectureNodes: [
+      { label: 'Security Gate', sublabel: 'HMAC · Bearer · IP', tone: 'dark' },
+      { label: 'Pinecone KB', sublabel: 'Medical Retrieval', tone: 'lime' },
+      { label: 'Tavily Search', sublabel: 'Live Guidelines', tone: 'pink' },
+      { label: 'Groq Vision', sublabel: 'Image Analysis', tone: 'purple' },
+    ],
+  },
+  {
+    id: 'breeds-ai',
+    number: '03',
+    title: 'BREEDSAI',
+    subtitle: 'Animal Breed Identification Platform',
+    category: 'COMPUTER VISION / DEEP LEARNING',
+    description:
+      'An AI-powered animal breed identification platform using deep learning and computer vision to classify animal breeds and generate AI-based prediction reports.',
+    technologies: ['Python', 'TensorFlow', 'MobileNetV2', 'OpenCV', 'SQLite'],
+    features: [
+      'Transfer-learning image classifier with MobileNetV2',
+      'Computer vision preprocessing pipeline using OpenCV',
+      'Automated animal breed prediction & confidence scoring',
+      'Prediction history management backed by SQLite',
+      'LLM-powered structured breed report generation',
+    ],
+    accent: 'purple',
+    liveDemoUrl: 'https://breedsai.onrender.com/',
+    githubUrl: 'https://github.com/MANOJBHARATHII',
+    architectureSummary: 'Image Upload → OpenCV Preprocess → MobileNetV2 Classifier → SQLite + LLM Report',
+    architectureNodes: [
+      { label: 'Image Input', sublabel: 'OpenCV Pipeline', tone: 'white' },
+      { label: 'MobileNetV2', sublabel: 'Transfer Learning', tone: 'purple' },
+      { label: 'SQLite Store', sublabel: 'Prediction History', tone: 'lime' },
+      { label: 'LLM Report', sublabel: 'AI Summary', tone: 'pink' },
+    ],
+  },
+];
