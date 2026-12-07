@@ -24,7 +24,7 @@ export function Contact() {
         {/* Left CTA Copy */}
         <div className="contact-anim lg:col-span-7">
           <span className="inline-block border-2 border-ink bg-lime px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-ink shadow-[3px_3px_0_#111111]">
-            OPEN TO SDE &amp; AI/ML OPPORTUNITIES
+            OPEN TO AI ENGINEERING OPPORTUNITIES
           </span>
 
           <h2 className="mt-5 text-4xl font-bold uppercase leading-[0.94] tracking-[-0.045em] text-white sm:text-5xl lg:text-6xl">

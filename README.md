@@ -42,4 +42,4 @@ npm run preview
 
 ## Resume Asset
 
-The resume PDF is served from `public/Manoj_S_Resume_Aligned.pdf` and wired directly to the **DOWNLOAD RESUME** button in the Hero section.
+The resume PDF is served from `public/Manoj_S_Resume_AI_Engineer_Final.pdf` and wired directly to the **DOWNLOAD RESUME** button in the Hero section.

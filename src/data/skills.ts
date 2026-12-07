@@ -2,6 +2,20 @@ import { SkillCategory } from '../types';
 
 export const skillCategories: SkillCategory[] = [
   {
+    id: 'agentic-ai',
+    title: 'Agentic AI',
+    shortLabel: 'AGENTS & ORCHESTRATION',
+    accent: 'lime',
+    items: [
+      { name: 'Agentic RAG', iconKey: 'workflow' },
+      { name: 'LangGraph', iconKey: 'workflow' },
+      { name: 'LangChain', iconKey: 'link' },
+      { name: 'Tool Calling', iconKey: 'plug' },
+      { name: 'Intent-Based Routing', iconKey: 'network' },
+      { name: 'Multimodal AI', iconKey: 'sparkles' },
+    ],
+  },
+  {
     id: 'programming',
     title: 'Programming',
     shortLabel: 'LANGUAGES',
@@ -20,10 +34,12 @@ export const skillCategories: SkillCategory[] = [
     accent: 'purple',
     items: [
       { name: 'FastAPI', iconKey: 'zap' },
-      { name: 'Spring Boot', iconKey: 'layers' },
       { name: 'REST APIs', iconKey: 'network' },
       { name: 'Microservices', iconKey: 'boxes' },
       { name: 'API Integration', iconKey: 'plug' },
+      { name: 'JWT / OAuth', iconKey: 'shield' },
+      { name: 'HMAC / Bearer', iconKey: 'shield' },
+      { name: 'Swagger / OpenAPI', iconKey: 'table' },
     ],
   },
   {

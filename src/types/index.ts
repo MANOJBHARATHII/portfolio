@@ -44,6 +44,7 @@ export interface ProfileData {
 
 export type SkillCategoryId =
   | 'all'
+  | 'agentic-ai'
   | 'programming'
   | 'backend'
   | 'ai-ml'

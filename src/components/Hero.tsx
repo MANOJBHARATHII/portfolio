@@ -33,7 +33,7 @@ export function Hero() {
               <span className="text-pink">.</span>
             </span>
             <span className="mt-2 inline-block border-2 border-ink bg-lime px-3 py-1 text-lg font-bold tracking-[-0.02em] text-ink shadow-[4px_4px_0_#111111] sm:text-2xl">
-              &amp; <span className="text-purple">AI / ML</span> ENGINEER
+              <span className="text-purple">{profileData.heroAccentTitle}</span>
             </span>
           </h1>
 
@@ -141,14 +141,14 @@ export function Hero() {
           <div className="hero-portrait-card relative z-10 mb-14 w-full max-w-[300px] border-[3px] border-ink bg-canvas p-3 shadow-[10px_10px_0_#B8F45A] sm:mb-16">
             <div className="mb-2 flex items-center justify-between font-mono text-[10px] font-medium uppercase tracking-[0.1em]">
               <span>MANOJ S</span>
-              <span>PROFILE // SDE-AI</span>
+              <span>PROFILE // AI ENGINEER</span>
             </div>
 
             <div className="relative h-72 w-full overflow-hidden border-2 border-ink bg-[#111111] text-white">
               {!imgError ? (
                 <img
                   src={profileData.portraitUrl}
-                  alt="Manoj S — Software Development Engineer & AI/ML Engineer"
+                  alt="Manoj S — AI Engineer, Agentic AI and LLM Applications"
                   onError={() => setImgError(true)}
                   className="h-full w-full object-cover object-top"
                   loading="eager"
