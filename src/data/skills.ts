@@ -10,9 +10,12 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Agentic RAG', iconKey: 'workflow' },
       { name: 'LangGraph', iconKey: 'workflow' },
       { name: 'LangChain', iconKey: 'link' },
+      { name: 'CrewAI', iconKey: 'workflow' },
       { name: 'Tool Calling', iconKey: 'plug' },
       { name: 'Intent-Based Routing', iconKey: 'network' },
       { name: 'Multimodal AI', iconKey: 'sparkles' },
+      { name: 'MCP', iconKey: 'plug' },
+      { name: 'A2A', iconKey: 'network' },
     ],
   },
   {
