@@ -50,7 +50,7 @@ export function Experience() {
                   {/* Timeline Marker */}
                   <div
                     aria-hidden="true"
-                    className={`timeline-marker-anim absolute -left-[29px] top-6 h-5 w-5 rounded-full border-[3px] border-ink sm:-left-[39px] ${
+                    className={`timeline-marker-anim absolute -left-[28px] top-6 h-5 w-5 rounded-full border-[3px] border-ink sm:-left-[38px] ${
                       exp.accent === 'lime' ? 'bg-lime' : 'bg-pink'
                     }`}
                   />

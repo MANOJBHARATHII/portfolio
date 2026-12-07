@@ -20,6 +20,7 @@ export interface ProfileData {
   aboutParagraphs: string[];
   keywords: string[];
   resumeUrl: string;
+  portraitUrl: string;
   location: string;
   email: string;
   phone: string;

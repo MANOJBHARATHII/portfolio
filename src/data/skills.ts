@@ -9,8 +9,8 @@ export const skillCategories: SkillCategory[] = [
     items: [
       { name: 'Python', iconKey: 'terminal' },
       { name: 'SQL', iconKey: 'database' },
-      { name: 'JavaScript', iconKey: 'code' },
-      { name: 'TypeScript', levelNote: 'Basics', iconKey: 'braces' },
+      { name: 'Java', iconKey: 'code' },
+      { name: 'TypeScript', iconKey: 'braces' },
     ],
   },
   {
@@ -20,7 +20,7 @@ export const skillCategories: SkillCategory[] = [
     accent: 'purple',
     items: [
       { name: 'FastAPI', iconKey: 'zap' },
-      { name: 'Django', iconKey: 'layers' },
+      { name: 'Spring Boot', iconKey: 'layers' },
       { name: 'REST APIs', iconKey: 'network' },
       { name: 'Microservices', iconKey: 'boxes' },
       { name: 'API Integration', iconKey: 'plug' },

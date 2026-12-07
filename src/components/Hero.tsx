@@ -1,8 +1,10 @@
-import { ArrowDown, ArrowRight, Cpu, Github, Layers, Linkedin, Mail, Sparkles, Terminal } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowDown, ArrowRight, Cpu, Github, Layers, Linkedin, Mail, Sparkles } from 'lucide-react';
 import { profileData } from '../data/profile';
 
 export function Hero() {
   const { codeSnippet } = profileData;
+  const [imgError, setImgError] = useState(false);
 
   return (
     <section
@@ -135,48 +137,39 @@ export function Hero() {
             <span className="absolute left-[-8px] top-1/2 h-3.5 w-3.5 rounded-full border-2 border-ink bg-white" />
           </div>
 
-          {/* Central Abstract Developer Monogram / Architecture Card */}
-          <div className="relative z-10 mb-14 w-full max-w-[300px] border-[3px] border-ink bg-canvas p-3 shadow-[10px_10px_0_#B8F45A] sm:mb-16">
+          {/* Central Developer Portrait Card */}
+          <div className="hero-portrait-card relative z-10 mb-14 w-full max-w-[300px] border-[3px] border-ink bg-canvas p-3 shadow-[10px_10px_0_#B8F45A] sm:mb-16">
             <div className="mb-2 flex items-center justify-between font-mono text-[10px] font-medium uppercase tracking-[0.1em]">
               <span>MANOJ S</span>
               <span>PROFILE // SDE-AI</span>
             </div>
 
-            <div className="relative h-56 overflow-hidden border-2 border-ink bg-[#111111] text-white">
-              <img
-                src="/manoj-profile.png"
-                alt="Portrait of Manoj S"
-                className="absolute inset-x-0 top-0 h-[148px] w-full object-cover object-[center_28%]"
-              />
-
-              {/* Subtle internal grid */}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 opacity-20"
-                style={{
-                  backgroundImage:
-                    'linear-gradient(#B8F45A 1px, transparent 1px), linear-gradient(90deg, #B8F45A 1px, transparent 1px)',
-                  backgroundSize: '20px 20px',
-                }}
-              />
-
-              <div className="absolute inset-x-0 bottom-0 z-10 flex h-[76px] flex-col items-center justify-center bg-[#111111] px-3">
-                <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.12em] text-lime">
-                  <Terminal size={12} />
-                  <span>PYTHON · FASTAPI · LANGGRAPH</span>
+            <div className="relative h-72 w-full overflow-hidden border-2 border-ink bg-[#111111] text-white">
+              {!imgError ? (
+                <img
+                  src={profileData.portraitUrl}
+                  alt="Manoj S — Software Development Engineer & AI/ML Engineer"
+                  onError={() => setImgError(true)}
+                  className="h-full w-full object-cover object-top"
+                  loading="eager"
+                />
+              ) : (
+                <div className="flex h-full w-full flex-col items-center justify-center p-5 text-white">
+                  <div className="flex h-24 w-24 items-center justify-center border-2 border-lime bg-purple shadow-[5px_5px_0_#B8F45A]">
+                    <span className="text-5xl font-bold tracking-tighter text-white">
+                      M<span className="text-lime">.</span>
+                    </span>
+                  </div>
                 </div>
+              )}
 
-                <div className="mt-1 flex gap-2">
-                  <span className="border border-white/30 bg-white/10 px-2 py-0.5 font-mono text-[9px] text-white/90">
-                    RAG
-                  </span>
-                  <span className="border border-white/30 bg-white/10 px-2 py-0.5 font-mono text-[9px] text-white/90">
-                    DOCKER
-                  </span>
-                  <span className="border border-white/30 bg-white/10 px-2 py-0.5 font-mono text-[9px] text-white/90">
-                    AWS
-                  </span>
-                </div>
+              <div className="absolute inset-x-0 bottom-0 z-10 flex items-center justify-between border-t-2 border-ink bg-[#111111]/95 px-3 py-2">
+                <span className="font-mono text-[9px] uppercase tracking-[0.1em] text-lime">
+                  PYTHON · FASTAPI · LANGGRAPH
+                </span>
+                <span className="border border-lime/60 px-1.5 py-0.5 font-mono text-[8px] text-white">
+                  RAG
+                </span>
               </div>
             </div>
 

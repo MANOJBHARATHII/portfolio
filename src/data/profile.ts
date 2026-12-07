@@ -33,6 +33,7 @@ export const profileData: ProfileData = {
     'AI Automation',
   ],
   resumeUrl: '/Manoj_S_Resume_Aligned.pdf',
+  portraitUrl: '/manoj-profile.png',
   location: 'Chennai, Tamil Nadu, India',
   email: 'manojbhaarathii@gmail.com',
   phone: '9003735585',

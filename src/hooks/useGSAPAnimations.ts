@@ -34,12 +34,22 @@ export function useGSAPAnimations(rootRef: RefObject<HTMLElement>) {
         clearProps: 'transform,opacity',
       });
 
-      // Hero right visual panel reveal
+      // Hero right visual panel & profile image reveal
       gsap.from('.hero-visual-panel', {
         x: 32,
         opacity: 0,
         duration: 0.85,
         delay: 0.2,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity',
+      });
+
+      gsap.from('.hero-portrait-card', {
+        scale: 0.92,
+        y: 22,
+        opacity: 0,
+        duration: 0.75,
+        delay: 0.28,
         ease: 'power3.out',
         clearProps: 'transform,opacity',
       });
